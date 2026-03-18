@@ -1,0 +1,29 @@
+Senior Data Scientist — LinkedIn Job Description
+
+About the Role:
+We are looking for a Senior Data Scientist to join our core ML platform team. You will design, build, and deploy machine learning models and data pipelines that power our recommendation and personalization systems at scale.
+
+Responsibilities:
+- Design and implement scalable ML pipelines using Python, Spark, and Airflow
+- Build and deploy production-grade models for ranking, recommendation, and anomaly detection
+- Partner with data engineers to build robust ETL pipelines and maintain data quality
+- Run A/B tests and experimentation frameworks to validate model improvements
+- Work with MLOps tools (MLflow, Kubeflow) to manage the full model lifecycle from training to deployment
+- Write clean, testable Python code with CI/CD pipelines using GitHub Actions
+- Collaborate cross-functionally with product, engineering, and analytics teams
+- Mentor junior data scientists and conduct code reviews
+
+Requirements:
+- 4+ years of experience in data science or machine learning engineering
+- Strong Python and SQL skills — pandas, NumPy, scikit-learn required
+- Experience with distributed computing frameworks: Spark, Dask, or Ray
+- Hands-on experience with ML experimentation: A/B testing, feature engineering, model evaluation
+- Familiarity with cloud platforms: AWS (SageMaker, S3, Redshift) or GCP (BigQuery, Vertex AI)
+- Experience with containerization: Docker, Kubernetes
+- Strong understanding of data warehousing concepts: dbt, data modeling, ETL/ELT
+- Excellent communication skills — ability to present findings to non-technical stakeholders
+
+Nice to Have:
+- Experience with LLMs, RAG pipelines, or fine-tuning foundation models
+- Familiarity with streaming data platforms: Kafka, Flink, or Kinesis
+- Experience with Terraform or infrastructure-as-code tools

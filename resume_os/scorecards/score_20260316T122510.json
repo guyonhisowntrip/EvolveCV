@@ -1,0 +1,24 @@
+{
+  "resume_source": "C:\\Users\\sharm\\OneDrive\\Desktop\\Projects\\Resume Maker\\resume_os\\resume_memory\\base_resume_parsed.json",
+  "evaluated_at": "2026-03-16T12:25:10.595606+00:00",
+  "recruiter": {
+    "score": 7.0,
+    "reasons": [
+      "This resume clearly demonstrates solid technical experience in ML/AI, with relevant tools and impactful achievements like saving 1,800 hours/week. However, the structure is a bit clunky, particularly the 'teams' breakdown within roles and the redundant 'projects' section which largely duplicates work experience. Many bullets still lack quantifiable outcomes, making it harder to quickly grasp the full business impact.",
+      "Top improvement: Condense the 'work experience' and 'projects' sections by integrating unique project details directly into relevant work experience bullets and removing the separate 'projects' section, focusing each bullet on quantifiable impact."
+    ]
+  },
+  "hiring_manager": {
+    "score": 8.0,
+    "reasons": [
+      "Nishant demonstrates strong ownership, leading teams and driving complex analytical projects, including engaging with senior stakeholders. The resume showcases solid application of ML and NLP techniques to solve challenging business problems with clear impact. However, the descriptions, while listing technologies and outcomes, often lack the deeper technical context on *why* certain architectural or algorithmic decisions were made.",
+      "Top improvement: Elaborate on the technical decision-making process, detailing architectural trade-offs, challenges encountered, and the rationale behind specific technology choices."
+    ]
+  },
+  "ats": {
+    "score": 8.7,
+    "keyword_matches": [],
+    "keyword_gaps": []
+  },
+  "overall_recommendation": "Good \u2014 minor improvements recommended before sending. Priority: Condense the 'work experience' and 'projects' sections by integrating unique project details directly into relevant work experience bullets and removing the separate 'projects' section, focusing each bullet on quantifiable impact."
+}

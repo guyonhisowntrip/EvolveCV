@@ -1,0 +1,24 @@
+{
+  "resume_source": "C:\\Users\\sharm\\OneDrive\\Desktop\\Projects\\Resume Maker\\resume_os\\resume_memory\\base_resume_parsed.json",
+  "evaluated_at": "2026-03-16T13:59:29.481976+00:00",
+  "recruiter": {
+    "score": 6.8,
+    "reasons": [
+      "This resume shows strong technical skills and relevant experience in ML, analytics, and data architecture. The candidate has worked on significant projects like anomaly detection and predictive modeling. However, the summary is generic fluff, and too many experience bullets describe activities rather than quantifiable achievements. The redundant \"Projects\" section is a waste of prime resume real estate.",
+      "Top improvement: Quantify the impact of every bullet point with specific numbers, percentages, and outcomes, and remove the redundant 'Projects' section, as it simply duplicates information from work experience."
+    ]
+  },
+  "hiring_manager": {
+    "score": 7.8,
+    "reasons": [
+      "Nishant demonstrates a solid understanding of analytical solution design and deployment, highlighting strong technical skills in machine learning and data architecture. The resume effectively showcases experience in leading teams, managing complex projects, and driving significant business outcomes through data-driven solutions. However, while technical components are listed, there's less explicit detail on the *why* behind technical decisions or the specific challenges encountered and overcome, which would further solidify technical depth and ownership.",
+      "Top improvement: Incorporate explicit technical decision-making and trade-off reasoning into project descriptions to demonstrate a deeper understanding of the engineering challenges involved."
+    ]
+  },
+  "ats": {
+    "score": 9.0,
+    "keyword_matches": [],
+    "keyword_gaps": []
+  },
+  "overall_recommendation": "Good \u2014 minor improvements recommended before sending. Priority: Quantify the impact of every bullet point with specific numbers, percentages, and outcomes, and remove the redundant 'Projects' section, as it simply duplicates information from work experience."
+}

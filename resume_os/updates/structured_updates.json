@@ -1,0 +1,138 @@
+[
+  {
+    "what_was_built": "Automated weekly status reports",
+    "problem_solved": "Eliminated manual, time-consuming report generation process",
+    "my_ownership": "Developed and implemented the automation solution",
+    "scale_and_impact": "Saved a team of 12 approximately 90 minutes every Friday, totaling 18 hours per week",
+    "technologies": [
+      "Python",
+      "Notion API"
+    ],
+    "source_mode": "A",
+    "source_doc_path": null,
+    "decision": "ADD_TO_RESUME",
+    "classified_at": "2026-03-16T11:24:04.330150+00:00"
+  },
+  {
+    "what_was_built": "Automated weekly status reports",
+    "problem_solved": "Eliminated manual generation of weekly status reports, which was consuming significant team time.",
+    "my_ownership": "Developed and implemented the automation solution.",
+    "scale_and_impact": "Saved a team of 12 approximately 90 minutes every Friday, totaling 18 hours of productivity per week.",
+    "technologies": [
+      "Python",
+      "Notion API"
+    ],
+    "source_mode": "A",
+    "source_doc_path": null,
+    "decision": "ADD_TO_RESUME",
+    "classified_at": "2026-03-16T11:30:18.279576+00:00"
+  },
+  {
+    "what_was_built": "Automated weekly status reports",
+    "problem_solved": "Eliminated manual report generation, saving significant time for the team.",
+    "my_ownership": "Solely developed and implemented the automation solution.",
+    "scale_and_impact": "Saved a team of 12 approximately 90 minutes every Friday, totaling 18 hours per month in reclaimed productivity.",
+    "technologies": [
+      "Python",
+      "Notion API"
+    ],
+    "source_mode": "A",
+    "source_doc_path": null,
+    "decision": "ADD_TO_RESUME",
+    "classified_at": "2026-03-16T11:31:31.193868+00:00"
+  },
+  {
+    "what_was_built": "Automation script for weekly status reports",
+    "problem_solved": "Manual, time-consuming generation of weekly status reports",
+    "my_ownership": "Developed and implemented",
+    "scale_and_impact": "Saved a team of 12 approximately 90 minutes every Friday",
+    "technologies": [
+      "Python",
+      "Notion API"
+    ],
+    "source_mode": "A",
+    "source_doc_path": null,
+    "decision": "ADD_TO_RESUME",
+    "classified_at": "2026-03-16T11:33:03.237417+00:00"
+  },
+  {
+    "what_was_built": "Automated weekly status reports",
+    "problem_solved": "Eliminated manual report generation, freeing up team time",
+    "my_ownership": "I automated",
+    "scale_and_impact": "Saved a team of 12 approximately 90 minutes every Friday",
+    "technologies": [
+      "Python",
+      "Notion API"
+    ],
+    "source_mode": "A",
+    "source_doc_path": null,
+    "decision": "ADD_TO_RESUME",
+    "classified_at": "2026-03-16T11:35:24.357493+00:00"
+  },
+  {
+    "what_was_built": "Automated weekly status reports",
+    "problem_solved": "Eliminated manual report generation, freeing up team time.",
+    "my_ownership": "Developed and implemented the automation script.",
+    "scale_and_impact": "Saved a team of 12 approximately 90 minutes every Friday.",
+    "technologies": [
+      "Python",
+      "Notion API"
+    ],
+    "source_mode": "A",
+    "source_doc_path": null,
+    "decision": "ADD_TO_RESUME",
+    "classified_at": "2026-03-16T11:36:39.124336+00:00"
+  },
+  {
+    "what_was_built": "An end-to-end candidate assessment agent.",
+    "problem_solved": "Slow and manual candidate assessment process, which originally took a week per candidate batch.",
+    "my_ownership": "Built the entire end-to-end candidate assessment agent.",
+    "scale_and_impact": "Enabled assessment of 500 people in a day, significantly increasing assessment throughput compared to the original weekly timeframe.",
+    "technologies": [],
+    "source_mode": "A",
+    "source_doc_path": null,
+    "decision": "ADD_TO_RESUME",
+    "classified_at": "2026-03-16T12:24:19.879819+00:00"
+  },
+  {
+    "what_was_built": "End-to-end candidate assessment agent",
+    "problem_solved": "Automated scoring of candidate submissions and final pass/fail judgment, significantly reducing manual assessment time.",
+    "my_ownership": "Built and utilized the assessment agent.",
+    "scale_and_impact": "Enabled assessment of 500 candidates per day, a substantial improvement from previously taking a week for the same volume.",
+    "technologies": [],
+    "source_mode": "A",
+    "source_doc_path": null,
+    "decision": "ADD_TO_RESUME",
+    "classified_at": "2026-03-16T13:58:46.817511+00:00"
+  },
+  {
+    "what_was_built": "Automated YouTube search and comment analysis application",
+    "problem_solved": "Enabled users to identify top videos on a given topic based on spike score and extract user intent/sentiment from video comments.",
+    "my_ownership": "Solely built the application.",
+    "scale_and_impact": "Provided insights into user desires and trending topics by analyzing top-performing YouTube videos and their comments.",
+    "technologies": [
+      "YouTube API"
+    ],
+    "company": "",
+    "role_at_time": "",
+    "time_frame": "",
+    "source_mode": "A",
+    "source_doc_path": null,
+    "decision": "ADD_TO_RESUME",
+    "classified_at": "2026-03-17T15:37:37.977763+00:00"
+  },
+  {
+    "what_was_built": "An automated YouTube search application for comments.",
+    "problem_solved": "Helped users find top videos based on a topic and understand user sentiment/wants by analyzing comments.",
+    "my_ownership": "Built the application from scratch.",
+    "scale_and_impact": "Identifies top videos using a 'spike score' and extracts insights from their comments to define user needs.",
+    "technologies": [],
+    "company": "",
+    "role_at_time": "",
+    "time_frame": "",
+    "source_mode": "A",
+    "source_doc_path": null,
+    "decision": "ADD_TO_RESUME",
+    "classified_at": "2026-03-17T15:42:18.760741+00:00"
+  }
+]

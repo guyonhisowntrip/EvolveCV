@@ -1,0 +1,24 @@
+{
+  "resume_source": "C:\\Users\\sharm\\OneDrive\\Desktop\\Projects\\Resume Maker\\resume_os\\resume_memory\\base_resume_parsed.json",
+  "evaluated_at": "2026-03-16T11:37:27.723462+00:00",
+  "recruiter": {
+    "score": 7.3,
+    "reasons": [
+      "This resume showcases a strong track record of applying analytical and ML solutions, with impressive quantifiable impacts and leadership experience. The structure is clean and easy to read, allowing quick identification of achievements. However, for a core Software, ML, or AI Engineering role at a top-tier tech company, the experience leans more towards solutions architecture, consulting, and project management rather than deep, hands-on engineering and MLOps. While technical concepts are mentioned, the depth of engineering contribution is often missing.",
+      "Top improvement: Reframe bullet points to explicitly highlight hands-on engineering contributions, specific system design choices, and the technical challenges overcome during deployment and scaling of ML/AI solutions."
+    ]
+  },
+  "hiring_manager": {
+    "score": 7.75,
+    "reasons": [
+      "Nishant presents as a strong analytical leader with solid experience across various complex data science and solution architecture projects. He demonstrates clear ownership through leading teams and driving significant business impact, particularly evident in the UK Retail tool saving ~1,800 hours/week. His work on Video KYC and product label NLP shows engagement with challenging technical domains and advanced algorithm application. The resume highlights significant contributions and a progression towards strategic technical leadership.",
+      "Top improvement: To significantly elevate his profile, Nishant needs to explicitly detail the technical decision-making process, including architectural and algorithmic trade-offs, and the specific challenges overcome during implementation, rather than just listing solutions or technologies used."
+    ]
+  },
+  "ats": {
+    "score": 8.7,
+    "keyword_matches": [],
+    "keyword_gaps": []
+  },
+  "overall_recommendation": "Good \u2014 minor improvements recommended before sending. Priority: Reframe bullet points to explicitly highlight hands-on engineering contributions, specific system design choices, and the technical challenges overcome during deployment and scaling of ML/AI solutions."
+}

@@ -1,0 +1,165 @@
+{
+  "source_file": "Resume Nishant Sharma.pdf",
+  "name": "Nishant Sharma",
+  "summary": "5+ years of experience in delivering analytical solutions across various domains. Passionate problem solver and fast learner with experience in problem definition, analysis, visualization and operationalization with focus on driving consumption for stakeholders. Proficient in building end solution view and scalable technical architecture to support sustainable deployments.",
+  "work_experience": [
+    {
+      "company": "BRIDGEi2i Analytics Solutions Pvt. Ltd.",
+      "role": "Project Manager, Intelligent Automation",
+      "location": "Bangalore, India",
+      "dates": "Jan 2020 - Present",
+      "teams": [
+        {
+          "team": "Growth Team | Cross Functional",
+          "bullets": [
+            "Worked directly with Director of Technology to support all business functions in BRIDGEi2i for all growth-related requests",
+            "Worked with one of the leading banks to design/build technical architecture and end solution view — solution architecture supports gesture identification, PAN card detection, and face matching algorithms to aid in Video KYC auditor process",
+            "Worked with leading insurance company to build a solution architecture for model-building web tool to understand lapse/response rate",
+            "Assisted various teams in building proposals on cloud deployments (AWS, Azure, etc.)"
+          ]
+        },
+        {
+          "team": "UAE Hospitality OTA | Strategy and Operations",
+          "bullets": [
+            "Part of 5-member team working directly with co-founder on building AI roadmap for the company",
+            "Identified 29 potential problem areas and 3 quick wins around the concept of holiday planning from customers/partners point of view",
+            "Potential solution developed had speech-to-text conversion, recommendation engine, and federated search to assist agents during customer touchpoints while booking",
+            "Built a demo asset for call center support after sector was hit by Covid"
+          ]
+        }
+      ]
+    },
+    {
+      "company": "BRIDGEi2i Analytics Solutions Pvt. Ltd.",
+      "role": "Senior Analytical Consultant, Consumer Packaged Goods",
+      "location": "Bangalore, India",
+      "dates": "Aug 2018 - Dec 2020",
+      "teams": [
+        {
+          "team": "Cleaning Supply & Laundry Consumer Goods | Strategy and Operations",
+          "bullets": [
+            "Developed a scalable framework with automated pre-processing, enrichment, and assignment of 5 types of labels to set of product descriptions",
+            "Worked with unstructured text data using combination of phonetics, FuzzyWuzzy, and rule-based system to identify right labels: brand, variant, segment, promotions, units of measurement",
+            "Delivered results with average accuracy of 85% across labels, enabling accurate reporting for clients"
+          ]
+        },
+        {
+          "team": "Personal & Household Consumer Goods | Warehouse and Distribution",
+          "bullets": [
+            "Led a team of 6 comprising web/app developer, business analysts, and a program manager",
+            "Managed client communication to gather requirements for mobile app used by field reps to collect data on products",
+            "Identified key outcomes from mobile app and defined 6 major reports to be consumed by stakeholders",
+            "Designed and developed Tableau reports providing end-to-end visibility on product availability/pricing, store marketing execution, field rep productivity, counterfeit tracking, and competitive intelligence"
+          ]
+        }
+      ]
+    },
+    {
+      "company": "Mu Sigma Business Solutions Pvt. Ltd.",
+      "role": "Decision Scientist",
+      "location": "Bangalore, India",
+      "dates": "May 2015 - June 2018",
+      "teams": [
+        {
+          "team": "UK Retail | Strategy and Operations",
+          "bullets": [
+            "Led a team of 5 trainee decision scientists to deliver a web tool consumed by category managers",
+            "Developed and deployed predictive models (XGBoost, Random Forest) across 36 categories with scenario modeling capabilities to help stakeholders pick the most profitable scenarios",
+            "Consolidated 50+ data sources to provide 360-degree view of product performance across all offline stores and various time frames, with automated data quality checks",
+            "Tool used by 300 registered category managers for day-to-day ranging decisions, saving ~1,800 hours per week across the department"
+          ]
+        },
+        {
+          "team": "US Technology | Business Intelligence and Finance",
+          "bullets": [
+            "Part of 2-member team working directly with Director of Business Intelligence on discovery-driven anomaly detection",
+            "Employed anomaly detection algorithms (Kendall, LOWESS, Robust Filter) on product repair rate to enable early detection of product quality issues and fraud prevention across high-cardinality dimensions (repair stores, regions, manufacturing plants)",
+            "Built interactive visualizations in Tableau and R Shiny to observe trends, drill down to root causes of anomalies, and gather business feedback"
+          ]
+        }
+      ]
+    }
+  ],
+  "skills": [
+    "Python",
+    "R",
+    "SQL",
+    "Machine Learning",
+    "XGBoost",
+    "Random Forest",
+    "Anomaly Detection",
+    "NLP",
+    "Tableau",
+    "R Shiny",
+    "Django",
+    "FuzzyWuzzy",
+    "AWS",
+    "Azure",
+    "Design Thinking",
+    "Technical Architecture Design",
+    "Problem Solving",
+    "Client Communication",
+    "Team Leadership",
+    "Speech-to-Text",
+    "Recommendation Systems",
+    "Federated Search"
+  ],
+  "education": [
+    {
+      "degree": "B.Tech. in Pulp & Paper Engineering",
+      "institution": "Indian Institute of Technology (IIT) Roorkee",
+      "location": "India",
+      "score": "7.116 / 10 CGPA",
+      "year": "2015",
+      "division": "First"
+    },
+    {
+      "degree": "XII - CBSE",
+      "institution": "Bakhshis Springdales School",
+      "location": "Kota, India",
+      "score": "80.2%",
+      "year": "2010",
+      "division": null
+    },
+    {
+      "degree": "X - CBSE",
+      "institution": "Bakhshis Springdales School",
+      "location": "Kota, India",
+      "score": "93.4%",
+      "year": "2008",
+      "division": "First"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Video KYC Solution Architecture",
+      "description": "Designed technical architecture for a Video KYC auditor assistance platform for a leading bank, integrating gesture identification, PAN card detection, and face matching algorithms to automate auditor workflow.",
+      "tech": ["Computer Vision", "Face Matching", "PAN Card Detection", "Gesture Recognition", "Technical Architecture"]
+    },
+    {
+      "name": "AI Roadmap — UAE Hospitality OTA",
+      "description": "Identified 29 problem areas and 3 quick wins in holiday planning for an OTA. Designed a solution incorporating speech-to-text, recommendation engine, and federated search for call center and booking support agents.",
+      "tech": ["Speech-to-Text", "Recommendation Engine", "Federated Search", "NLP"]
+    },
+    {
+      "name": "Product Label Entity Mapping Framework",
+      "description": "Built a scalable automated NLP framework that pre-processes and assigns 5 label types to product descriptions for a consumer goods client, achieving 85% average accuracy across all label categories.",
+      "tech": ["Python", "NLP", "FuzzyWuzzy", "Phonetics", "Rule-based Systems"]
+    },
+    {
+      "name": "UK Retail Category Management Web Tool",
+      "description": "Developed and deployed a web tool with XGBoost and Random Forest models across 36 product categories with scenario modeling. Consolidated 50+ data sources. Used by 300 category managers saving ~1,800 hours/week.",
+      "tech": ["XGBoost", "Random Forest", "Python", "Tableau", "SQL", "Automated Data Quality"]
+    },
+    {
+      "name": "Product Repair Anomaly Detection System",
+      "description": "Built an anomaly detection system using Kendall, LOWESS, and Robust Filter algorithms to surface early product quality issues and fraud across high-cardinality dimensions including repair stores, regions, and manufacturing plants.",
+      "tech": ["Anomaly Detection", "Kendall Tau", "LOWESS", "Robust Filter", "R Shiny", "Tableau"]
+    },
+    {
+      "name": "Field Rep Mobile App Data Pipeline",
+      "description": "Led a 6-person team to build a mobile app for field reps to collect in-store product data. Defined 6 major stakeholder reports covering product availability, pricing, store marketing execution, counterfeit tracking, and competitive intelligence.",
+      "tech": ["Mobile App Development", "Tableau", "SQL", "Data Pipeline"]
+    }
+  ]
+}

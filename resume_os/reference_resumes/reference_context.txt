@@ -1,0 +1,126 @@
+===================================================================
+RESUME CONTEXT FILE — AI4BI / Accenture Role Adaptation
+===================================================================
+
+SOURCE: Monica Gupta CV (Senior Manager, Accenture Strategy & Consulting)
+PURPOSE: Extract and adapt key sections for my own resume, with differentiation.
+
+-------------------------------------------------------------------
+SECTION 1: ROLE TITLE & POSITIONING
+-------------------------------------------------------------------
+Role: Global Lead – AI for BI Capability (shared/co-lead role)
+Company: Accenture, Strategy and Consulting
+Duration: June 2022 – Present
+
+NOTE: I was one of the global leads on the AI for BI capability alongside
+the team. This is a shared leadership position — my resume should reflect
+"Global Lead – AI for BI Capability" as a co-leadership role, not sole ownership.
+
+-------------------------------------------------------------------
+SECTION 2: PROFESSIONAL SUMMARY — BASE (KEEP AS-IS FROM SOURCE)
+-------------------------------------------------------------------
+"Highly accomplished Senior Product & Strategy Leader with over 11 years
+of experience driving AI/GenAI-powered transformations in Business
+Intelligence for Fortune 500 clients. Proven ability to bridge executive
+vision with technical execution, consistently delivering tangible business
+outcomes and fostering innovation. Drove the end-to-end product lifecycle
+for IP-protected AI/GenAI offerings, from ideation and roadmap
+prioritization to go-to-market strategy and client adoption. Excel at
+fostering client partnerships and leading multi-disciplinary teams (Data
+Scientists, ML Engineers, Cloud Architects, Application developers)
+ensuring alignment between AI capabilities and BI objectives, supported
+by a strong background in BI and Data Analytics."
+
+-------------------------------------------------------------------
+SECTION 2A: MY DIFFERENTIATOR — ADD/BLEND INTO BIO
+-------------------------------------------------------------------
+Key differentiating angle:
+- I am a HANDS-ON builder in addition to being a strategist.
+- I have personally developed GenAI utilities that were directly
+  productized — i.e., they became part of the shipped AI for BI product.
+- This dual role (Strategy + Builder) sets me apart from a pure
+  product/strategy leader profile.
+
+SUGGESTED ADDITION TO BIO (blend naturally):
+"Uniquely positioned at the intersection of strategy and engineering,
+with a hands-on track record of building GenAI utilities that were
+directly integrated into production-grade AI for BI offerings. Operates
+effectively across both the strategic and builder dimensions — from
+shaping product vision and go-to-market strategy to personally
+engineering GenAI components that became core parts of the product."
+
+TONE GUIDANCE: The base bio positions the profile as a bridge between
+executive vision and technical teams. My differentiator should shift
+that slightly — I don't just bridge; I also build. Frame it as:
+"not just the architect of the strategy, but also a contributor on
+the build side."
+
+-------------------------------------------------------------------
+SECTION 3: HIGH IMPACT PROJECT BULLETS — KEEP AS-IS
+-------------------------------------------------------------------
+(Copy verbatim into resume under Accenture role)
+
+• Yearly realizable cost savings of up to 5.5 Mn USD in Medical Costs
+  for a US-based healthcare client.
+
+• Insights on MOR metrics in 10 sec with over 90% accuracy for a
+  Global Healthcare provider.
+
+• 60% Productivity improvement of BI team and enablement of
+  cross-functional insights for a Global snacking company.
+
+• 80% reduction in Time to generate Monthly insights for a Thailand
+  based Power Company across upstream, midstream and downstream
+  operations.
+
+• AI Assistant for category managers and topline executives which is
+  flexible, accurate and user friendly for a Global food, snack and
+  beverage company.
+
+-------------------------------------------------------------------
+SECTION 4: ROLE RESPONSIBILITIES — ADAPT FROM SOURCE
+-------------------------------------------------------------------
+(These can be used as a base; adapt wording to reflect hands-on angle)
+
+Base bullets (from Monica's CV):
+- Spearheading the strategic vision and end-to-end product lifecycle for
+  Accenture's global AI for BI offerings, driving continuous innovation
+  through the introduction of next-gen AI Agents and advanced BI
+  experiences (Proactive, Conversational, Augmented BI).
+- Leveraging deep market and client intelligence to architect and
+  commercialize high-impact, AI-driven BI solutions, ensuring strategic
+  alignment with evolving client needs and market trends.
+- Orchestrating pre-sales and delivery for AI for BI assets, holding
+  accountability for client success, project profitability, and risk
+  mitigation across multi-million dollar engagements.
+- Consistently delivering quantifiable business outcomes, overseeing
+  20+ strategic client deployments across diverse sectors (healthcare,
+  energy, CPG, lifescience).
+
+MY ADDITIONAL BULLET (to reflect hands-on/builder role):
+- Personally engineered GenAI utilities (e.g., [insert specific
+  utility names/types here]) that were evaluated, refined, and
+  directly integrated as core components of the AI for BI product —
+  contributing at both the strategy and build layer of the product
+  lifecycle.
+
+-------------------------------------------------------------------
+SECTION 5: NOTES FOR RESUME WRITER
+-------------------------------------------------------------------
+1. The base bio and high-impact bullets should remain substantively
+   unchanged — they are strong and well-articulated.
+
+2. The key addition is the BUILDER narrative: make sure it comes
+   through clearly in both the summary AND a dedicated bullet under
+   the role. It should not feel like a footnote.
+
+3. Avoid making it sound like two separate people — weave strategy
+   and hands-on building together as a unified, rare combination.
+
+4. Placeholder to fill in: [specific GenAI utilities you built that
+   became part of the product — add names, e.g., RAG pipeline,
+   prompt orchestration layer, evaluation framework, etc.]
+
+===================================================================
+END OF CONTEXT FILE
+===================================================================

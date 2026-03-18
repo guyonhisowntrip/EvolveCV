@@ -1,0 +1,103 @@
+{
+  "jd_source": "job_descriptions\\senior_data_scientist_linkedin.txt",
+  "analyzed_at": "2026-03-16T10:34:26.616978+00:00",
+  "matched_keywords": [
+    "aws",
+    "rag",
+    "scala"
+  ],
+  "missing_keywords": [
+    "a/b testing",
+    "about",
+    "actions",
+    "airflow",
+    "bigquery",
+    "build",
+    "ci/cd",
+    "collaborate",
+    "dask",
+    "data",
+    "data pipeline",
+    "dbt",
+    "description",
+    "design",
+    "docker",
+    "elt",
+    "etl",
+    "excellent",
+    "experience",
+    "experimentation",
+    "familiarity",
+    "feature engineering",
+    "fine-tuning",
+    "flink",
+    "gcp",
+    "github",
+    "github actions",
+    "hands",
+    "have",
+    "job",
+    "kafka",
+    "kinesis",
+    "kubeflow",
+    "kubernetes",
+    "linkedin",
+    "llm",
+    "llms",
+    "machine learning",
+    "mentor",
+    "mlflow",
+    "mlops",
+    "nice",
+    "numpy",
+    "pandas",
+    "partner",
+    "python",
+    "ray",
+    "redshift",
+    "requirements",
+    "responsibilities",
+    "role",
+    "run",
+    "sagemaker",
+    "scientist",
+    "scikit-learn",
+    "senior",
+    "spark",
+    "sql",
+    "streaming",
+    "strong",
+    "terraform",
+    "vertex",
+    "work",
+    "write",
+    "you"
+  ],
+  "suggested_rewrites": [
+    {
+      "original": "Worked directly with Director of Technology to support all business functions in BRIDGEi2i for all growth-related requests",
+      "rewrite": "Developed and deployed XGBoost and Random Forest models across 36 categories using scikit-learn and Python, with automated data quality CI/CD checks.",
+      "keywords_added": [
+        "scikit-learn",
+        "ci/cd"
+      ]
+    },
+    {
+      "original": "Worked with one of the leading banks to design/build technical architecture and end solution view \u2014 solution architecture supports gesture identification, PAN card detection, and face matching algorithms to aid in Video KYC auditor process",
+      "rewrite": "Built Spark-based ETL data pipeline consolidating 50+ sources into a unified product performance warehouse, saving 1,800 hours/week for 300 users.",
+      "keywords_added": [
+        "spark",
+        "etl",
+        "data pipeline"
+      ]
+    },
+    {
+      "original": "Worked with leading insurance company to build a solution architecture for model-building web tool to understand lapse/response rate",
+      "rewrite": "Led anomaly detection system using Kendall, LOWESS, and MLflow model tracking across manufacturing plants and repair stores.",
+      "keywords_added": [
+        "mlflow",
+        "mlops"
+      ]
+    }
+  ]
+}

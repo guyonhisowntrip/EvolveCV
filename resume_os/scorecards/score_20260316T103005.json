@@ -1,0 +1,44 @@
+{
+  "resume_source": "resume_memory\\base_resume_parsed.json",
+  "evaluated_at": "2026-03-16T10:30:05.329564+00:00",
+  "recruiter": {
+    "score": 7.0,
+    "reasons": [
+      "Strong quantified bullets in the Mu Sigma section \u2014 300 users and 1800 hrs/week saved are exactly what I want to see. The BRIDGEi2i Growth Team section reads like a list of meetings, not achievements. Skills are buried at the bottom as a table. The IIT Roorkee B.Tech in Pulp & Paper raises an immediate question for tech roles.",
+      "Top improvement: Move a Skills section to the top and cut the vague Growth Team bullets."
+    ]
+  },
+  "hiring_manager": {
+    "score": 7.5,
+    "reasons": [
+      "The Mu Sigma work demonstrates genuine technical ownership \u2014 leading 5 decision scientists and consolidating 50+ data sources shows real depth. The anomaly detection work (Kendall, LOWESS, Robust Filter) signals someone who digs into algorithms. BRIDGEi2i bullets feel high-level and PM-ish \u2014 I cannot tell what this person actually built vs. reviewed.",
+      "Top improvement: Replace 'assisted various teams' and 'worked with' phrasing with what you personally built."
+    ]
+  },
+  "ats": {
+    "score": 6.0,
+    "keyword_matches": [
+      "Python",
+      "SQL",
+      "XGBoost",
+      "Random Forest",
+      "Tableau",
+      "NLP",
+      "R",
+      "Django",
+      "AWS",
+      "Azure"
+    ],
+    "keyword_gaps": [
+      "Machine Learning Engineer",
+      "Data Engineer",
+      "MLOps",
+      "CI/CD",
+      "Spark",
+      "Pandas",
+      "scikit-learn",
+      "Docker"
+    ]
+  },
+  "overall_recommendation": "Good \u2014 minor improvements recommended before sending. Priority: Move a Skills section to the top and cut the vague Growth Team bullets."
+}

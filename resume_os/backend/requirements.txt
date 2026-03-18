@@ -1,0 +1,8 @@
+google-genai
+langgraph
+fastapi
+uvicorn[standard]
+python-docx
+pymupdf
+python-multipart
+pydantic

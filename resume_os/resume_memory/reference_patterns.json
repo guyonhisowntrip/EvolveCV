@@ -1,0 +1,63 @@
+[
+  {
+    "source_file": "Monica Gupta_CV.pdf",
+    "context_note": "===================================================================\nRESUME CONTEXT FILE \u2014 AI4BI / Accenture Role Adaptation\n===================================================================\n\nSOURCE: Monica Gupta CV (Senior Manager, Accenture Strategy & Consulting)\nPURPOSE: Extract and adapt key sections for my own resume, with differentiation.\n\n-------------------------------------------------------------------\nSECTION 1: ROLE TITLE & POSITIONING\n-------------------------------------------------------------------\nRole: Global Lead \u2013 AI for BI Capability (shared/co-lead role)\nCompany: Accenture, Strategy and Consulting\nDuration: June 2022 \u2013 Present\n\nNOTE: I was one of the global leads on the AI for BI capability alongside\nthe team. This is a shared leadership position \u2014 my resume should reflect\n\"Global Lead \u2013 AI for BI Capability\" as a co-leadership role, not sole ownership.\n\n-------------------------------------------------------------------\nSECTION 2: PROFESSIONAL SUMMARY \u2014 BASE (KEEP AS-IS FROM SOURCE)\n-------------------------------------------------------------------\n\"Highly accomplished Senior Product & Strategy Leader with over 11 years\nof experience driving AI/GenAI-powered transformations in Business\nIntelligence for Fortune 500 clients. Proven ability to bridge executive\nvision with technical execution, consistently delivering tangible business\noutcomes and fostering innovation. Drove the end-to-end product lifecycle\nfor IP-protected AI/GenAI offerings, from ideation and roadmap\nprioritization to go-to-market strategy and client adoption. Excel at\nfostering client partnerships and leading multi-disciplinary teams (Data\nScientists, ML Engineers, Cloud Architects, Application developers)\nensuring alignment between AI capabilities and BI objectives, supported\nby a strong background in BI and Data Analytics.\"\n\n-------------------------------------------------------------------\nSECTION 2A: MY DIFFERENTIATOR \u2014 ADD/BLEND INTO BIO\n-------------------------------------------------------------------\nKey differentiating angle:\n- I am a HANDS-ON builder in addition to being a strategist.\n- I have personally developed GenAI utilities that were directly\n  productized \u2014 i.e., they became part of the shipped AI for BI product.\n- This dual role (Strategy + Builder) sets me apart from a pure\n  product/strategy leader profile.\n\nSUGGESTED ADDITION TO BIO (blend naturally):\n\"Uniquely positioned at the intersection of strategy and engineering,\nwith a hands-on track record of building GenAI utilities that were\ndirectly integrated into production-grade AI for BI offerings. Operates\neffectively across both the strategic and builder dimensions \u2014 from\nshaping product vision and go-to-market strategy to personally\nengineering GenAI components that became core parts of the product.\"\n\nTONE GUIDANCE: The base bio positions the profile as a bridge between\nexecutive vision and technical teams. My differentiator should shift\nthat slightly \u2014 I don't just bridge; I also build. Frame it as:\n\"not just the architect of the strategy, but also a contributor on\nthe build side.\"\n\n-------------------------------------------------------------------\nSECTION 3: HIGH IMPACT PROJECT BULLETS \u2014 KEEP AS-IS\n-------------------------------------------------------------------\n(Copy verbatim into resume under Accenture role)\n\n\u2022 Yearly realizable cost savings of up to 5.5 Mn USD in Medical Costs\n  for a US-based healthcare client.\n\n\u2022 Insights on MOR metrics in 10 sec with over 90% accuracy for a\n  Global Healthcare provider.\n\n\u2022 60% Productivity improvement of BI team and enablement of\n  cross-functional insights for a Global snacking company.\n\n\u2022 80% reduction in Time to generate Monthly insights for a Thailand\n  based Power Company across upstream, midstream and downstream\n  operations.\n\n\u2022 AI Assistant for category managers and topline executives which is\n  flexible, accurate and user friendly for a Global food, snack and\n  beverage company.\n\n-------------------------------------------------------------------\nSECTION 4: ROLE RESPONSIBILITIES \u2014 ADAPT FROM SOURCE\n-------------------------------------------------------------------\n(These can be used as a base; adapt wording to reflect hands-on angle)\n\nBase bullets (from Monica's CV):\n- Spearheading the strategic vision and end-to-end product lifecycle for\n  Accenture's global AI for BI offerings, driving continuous innovation\n  through the introduction of next-gen AI Agents and advanced BI\n  experiences (Proactive, Conversational, Augmented BI).\n- Leveraging deep market and client intelligence to architect and\n  commercialize high-impact, AI-driven BI solutions, ensuring strategic\n  alignment with evolving client needs and market trends.\n- Orchestrating pre-sales and delivery for AI for BI assets, holding\n  accountability for client success, project profitability, and risk\n  mitigation across multi-million dollar engagements.\n- Consistently delivering quantifiable business outcomes, overseeing\n  20+ strategic client deployments across diverse sectors (healthcare,\n  energy, CPG, lifescience).\n\nMY ADDITIONAL BULLET (to reflect hands-on/builder role):\n- Personally engineered GenAI utilities (e.g., [insert specific\n  utility names/types here]) that were evaluated, refined, and\n  directly integrated as core components of the AI for BI product \u2014\n  contributing at both the strategy and build layer of the product\n  lifecycle.\n\n-------------------------------------------------------------------\nSECTION 5: NOTES FOR RESUME WRITER\n-------------------------------------------------------------------\n1. The base bio and high-impact bullets should remain substantively\n   unchanged \u2014 they are strong and well-articulated.\n\n2. The key addition is the BUILDER narrative: make sure it comes\n   through clearly in both the summary AND a dedicated bullet under\n   the role.\n\n3. Avoid making it sound like two separate people \u2014 weave strategy\n   and hands-on building together as a unified, rare combination.\n\n4. Placeholder to fill in: [specific GenAI utilities you built that\n   became part of the product \u2014 add names, e.g., RAG pipeline,\n   prompt orchestration layer, evaluation framework, etc.]\n\n===================================================================\nEND OF CONTEXT FILE\n===================================================================",
+    "extracted_items": [
+      {
+        "original": "Global lead \u2013 AI for BI Capability",
+        "section": "Experience",
+        "adaptation_note": "Adapt to reflect co-leadership of this capability within Accenture."
+      },
+      {
+        "original": "Highly accomplished Senior Product & Strategy Leader with over 11 years of experience driving AI/GenAI-powered transformations in Business Intelligence for Fortune 500 clients. Proven ability to bridge executive vision with technical execution, consistently delivering tangible business outcomes and fostering innovation. Drove the end-to-end product lifecycle for IP-protected AI/GenAI offerings, from ideation and roadmap prioritization to go-to-market strategy and client adoption. Excel at fostering client partnerships and leading multi-disciplinary teams (Data Scientists, ML Engineers, Cloud Architects, Application developers) ensuring alignment between AI capabilities and BI objectives, supported by a strong background in BI and Data Analytics.",
+        "section": "Professional Summary",
+        "adaptation_note": "Integrate the 'hands-on builder' differentiator into this strong strategic base."
+      },
+      {
+        "original": "Yearly realizable cost savings of upto 5.5 Mn USD in Medical Costs for a US based healthcare",
+        "section": "Experience",
+        "adaptation_note": "Use this structure for your own quantified project achievements."
+      },
+      {
+        "original": "Insights on MOR metrics in 10 sec with over 90% accuracy for a Global Healthcare provider",
+        "section": "Experience",
+        "adaptation_note": "Adapt for similar high-impact, time-saving, or accuracy-driven projects."
+      },
+      {
+        "original": "60% Productivity improvement of BI team and enablement of cross-functional insights for a Global snacking company",
+        "section": "Experience",
+        "adaptation_note": "Apply this format to showcase your productivity and cross-functional impact."
+      },
+      {
+        "original": "80% reduction in Time to generate Monthly insights for a Thailand based Power Company across upstream, midstream and downstream operations",
+        "section": "Experience",
+        "adaptation_note": "Use this to highlight significant reductions in time or resource consumption."
+      },
+      {
+        "original": "AI Assistant for category managers and topline executives which is flexible, accurate and user friendly for a Global food, snack and beverage company",
+        "section": "Experience",
+        "adaptation_note": "Describe an AI assistant or tool you developed, focusing on user benefits."
+      },
+      {
+        "original": "Spearheading the strategic vision and end-to-end product lifecycle for Accenture's global AI for BI offerings, driving continuous innovation through the introduction of next-gen AI Agents and advanced BI experiences (Proactive, Conversational, Augmented BI).",
+        "section": "Experience",
+        "adaptation_note": "Adapt to reflect your specific contributions to strategic vision and product lifecycle, including hands-on building."
+      },
+      {
+        "original": "Leveraging deep market and client intelligence to architect and commercialize high-impact, AI-driven BI solutions, ensuring strategic alignment with evolving client needs and market trends.",
+        "section": "Experience",
+        "adaptation_note": "Rewrite to detail your role in architecting and commercializing AI-driven solutions."
+      },
+      {
+        "original": "Orchestrating pre-sales and delivery for AI for BI assets, holding accountability for client success, project profitability, and risk mitigation across multi-million dollar engagements.",
+        "section": "Experience",
+        "adaptation_note": "Describe your involvement in pre-sales and delivery, emphasizing accountability and impact."
+      },
+      {
+        "original": "Consistently delivering quantifiable business outcomes, overseeing over 20+ strategic client deployments across diverse sectors (e.g., healthcare, energy, CPG, lifescience), resulting in significant cost reductions, productivity gains, and pioneering GenAI applications for Fortune 500 enterprises.",
+        "section": "Experience",
+        "adaptation_note": "Illustrate your track record of delivering measurable business outcomes and deploying GenAI."
+      }
+    ]
+  }
+]

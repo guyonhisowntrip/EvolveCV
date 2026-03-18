@@ -1,0 +1,61 @@
+[
+  {
+    "bullet": "Automated weekly status report generation using Python and Notion API, saving a 12-person team 90 minutes weekly.",
+    "tech": [
+      "Python",
+      "Notion API"
+    ],
+    "source_mode": "A",
+    "created_at": "2026-03-16T11:33:07.038312+00:00"
+  },
+  {
+    "bullet": "Automated weekly status reports using Python and Notion API, saving a 12-person team 90 minutes every Friday.",
+    "tech": [
+      "Python",
+      "Notion API"
+    ],
+    "source_mode": "A",
+    "created_at": "2026-03-16T11:35:30.114408+00:00"
+  },
+  {
+    "bullet": "Automated weekly status reports with Python and Notion API, saving a 12-person team 90 minutes every week.",
+    "tech": [
+      "Python",
+      "Notion API"
+    ],
+    "source_mode": "A",
+    "created_at": "2026-03-16T11:36:42.937289+00:00"
+  },
+  {
+    "bullet": "Developed an end-to-end candidate assessment agent, reducing assessment time by 80% and enabling 500 daily assessments.",
+    "tech": [],
+    "source_mode": "A",
+    "created_at": "2026-03-16T12:24:25.830268+00:00"
+  },
+  {
+    "bullet": "Engineered an end-to-end assessment agent, automating candidate scoring for 500 daily, cutting assessment time from one week to one day.",
+    "tech": [],
+    "source_mode": "A",
+    "created_at": "2026-03-16T13:58:51.999145+00:00"
+  },
+  {
+    "bullet": "Built an automated YouTube search and comment analysis application using YouTube API, enabling users to identify top videos and extract user intent.",
+    "tech": [
+      "YouTube API"
+    ],
+    "source_mode": "A",
+    "created_at": "2026-03-17T15:37:42.789790+00:00",
+    "company": "",
+    "role_at_time": "",
+    "time_frame": ""
+  },
+  {
+    "bullet": "Built an automated YouTube search application, identifying top videos via 'spike scores' and extracting user needs from comments.",
+    "tech": [],
+    "source_mode": "A",
+    "created_at": "2026-03-17T15:42:25.827711+00:00",
+    "company": "",
+    "role_at_time": "",
+    "time_frame": ""
+  }
+]

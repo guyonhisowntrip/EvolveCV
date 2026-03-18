@@ -1,0 +1,24 @@
+{
+  "resume_source": "C:\\Users\\sharm\\OneDrive\\Desktop\\Projects\\Resume Maker\\resume_os\\resume_memory\\base_resume_parsed.json",
+  "evaluated_at": "2026-03-17T15:43:00.950460+00:00",
+  "recruiter": {
+    "score": 8.3,
+    "reasons": [
+      "This resume quickly showcases strong technical depth and a clear track record of delivering impactful analytical and AI solutions across various domains. The quantifiable achievements, specific technologies used (XGBoost, Random Forest, NLP, CV components), and experience in designing solution architectures are impressive. The candidate clearly has hands-on experience in building and deploying complex ML systems that drive significant business value.",
+      "Top improvement: The summary section is generic and buzzword-heavy; it needs to be rewritten to highlight specific technical expertise, domain specializations, and quantifiable achievements upfront."
+    ]
+  },
+  "hiring_manager": {
+    "score": 7.75,
+    "reasons": [
+      "Nishant presents a strong background in analytical solutions and data science, demonstrating clear leadership in driving complex projects from conception to deployment. The resume effectively highlights ownership over significant initiatives and positive business outcomes. While a broad range of technical applications are listed, the document lacks deeper insight into the specific technical trade-offs, design decisions, and engineering challenges that were faced and overcome.",
+      "Top improvement: Elaborate on the technical 'how' and 'why' for key projects, detailing specific architectural decisions, engineering challenges, and the trade-offs considered during development."
+    ]
+  },
+  "ats": {
+    "score": 9.0,
+    "keyword_matches": [],
+    "keyword_gaps": []
+  },
+  "overall_recommendation": "Strong \u2014 ready to send. Priority: Elaborate on the technical 'how' and 'why' for key projects, detailing specific architectural decisions, engineering challenges, and the trade-offs considered during development."
+}

@@ -1,0 +1,43 @@
+{
+  "generated_at": "2026-03-17T15:42:26.079647+00:00",
+  "resume_version": "resume_AI_Product_Strategy_Resume_v1.docx",
+  "ready_to_upload": true,
+  "checks": [
+    {
+      "item": "Professional summary",
+      "status": "pass"
+    },
+    {
+      "item": "Email present",
+      "status": "warn",
+      "detail": "Add email to contact section"
+    },
+    {
+      "item": "LinkedIn URL",
+      "status": "warn",
+      "detail": "Add LinkedIn URL before uploading"
+    },
+    {
+      "item": "Work experience present",
+      "status": "pass"
+    },
+    {
+      "item": "All experiences have dates",
+      "status": "pass"
+    },
+    {
+      "item": "Bullets with metrics \u226550%",
+      "status": "pass"
+    },
+    {
+      "item": "Skills populated",
+      "status": "pass"
+    },
+    {
+      "item": "Education present",
+      "status": "pass"
+    }
+  ],
+  "warnings": 2,
+  "failures": 0
+}
